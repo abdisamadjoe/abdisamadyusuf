@@ -6,7 +6,7 @@ export const EDUCATION: Education[] = [
     school: "SIMAD University",
     degree: "Bachelor’s degree",
     fieldOfStudy: "Computer Science",
-    logo: "/icons/SIMAD.svg",
+    logo: "/icons/simad.svg",
     period: {
       start: "09.2017",
       end: "09.2021",
