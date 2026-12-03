@@ -1,7 +1,6 @@
-import { AvatarLights } from "@/features/portfolio/components/avatar-lights"
 import { USER } from "@/features/portfolio/data/user"
 
-import { AvatarLightsToggle } from "./avatar-lights-toggle"
+import { AvatarPortrait } from "./avatar-portrait"
 import { FlipSentences } from "./flip-sentences"
 import { PronounceMyName } from "./pronounce-my-name"
 import { VerifiedIcon } from "./verified-icon"
@@ -10,12 +9,7 @@ export function ProfileHeader() {
   return (
     <div className="screen-line-bottom flex flex-col items-center overflow-y-clip border-x border-line">
       <div className="flex w-full flex-col items-center pt-4 sm:pt-8">
-        <AvatarLightsToggle className="group/avatar-lights-toggle flex outline-none">
-          <AvatarLights
-            className="ring-border ring-offset-background group-focus-visible/avatar-lights-toggle:ring-1 group-focus-visible/avatar-lights-toggle:ring-offset-2"
-            variants={USER.avatarVariants}
-          />
-        </AvatarLightsToggle>
+        <AvatarPortrait src={USER.avatar} alt={USER.displayName} />
       </div>
 
       <div className="screen-line-top z-1 mt-6 flex w-full flex-col items-center sm:mt-8">

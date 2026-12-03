@@ -39,14 +39,14 @@ export const USER: User = {
 - I’m ranked in the **Top 1% globally** on <img src="/icons/tryhackme.svg" alt="tryhackme logo" style="height: 1.2em; width: auto; display: inline-block; vertical-align: middle; margin-left: 0.5em; margin-right: 0.2em;" /> [TryHackMe](https://tryhackme.com/p/bobst0ne), and practice on platforms like <img src="/icons/letsdefend.svg" alt="letsdefend logo" style="height: 1.2em; width: auto; display: inline-block; vertical-align: middle; margin-left: 0.5em; margin-right: 0.2em;" /> [LetsDefend](https://app.letsdefend.io/user/bobst0ne) and <img src="/icons/cyberdefenders.svg" alt="cyberdefenders logo" style="height: 1.2em; width: auto; display: inline-block; vertical-align: middle; margin-left: 0.5em; margin-right: 0.2em;" /> [CyberDefenders](https://cyberdefenders.org/p/bobst0ne).
 - Need a secure web app or SaaS platform? [Email me to scope your project](mailto:hello@abdisamadjoe.com).
 `,
-  avatar: "/abdisamad-yusuf.webp",
+  avatar: "/abdisamadyusuf.webp",
   avatarVariants: {
-    lightOff: "/abdisamad-yusuf.webp",
-    lightOn: "/abdisamad-yusuf.webp",
-    darkOff: "/abdisamad-yusuf.webp",
-    darkOn: "/abdisamad-yusuf.webp",
+    lightOff: "/abdisamadyusuf.webp",
+    lightOn: "/abdisamadyusuf.webp",
+    darkOff: "/abdisamadyusuf.webp",
+    darkOn: "/abdisamadyusuf.webp",
   },
-  ogImage: "/abdisamad-yusuf.webp",
+  ogImage: "/abdisamadyusuf.webp",
   namePronunciationUrl: "",
   timeZone: "Africa/Nairobi",
   keywords: [
