@@ -21,7 +21,6 @@ export function TOC() {
           { title: "Projects", url: "#projects", depth: 2 },
           { title: "Certifications", url: "#certs", depth: 2 },
           { title: "Bookmarks", url: "#bookmarks", depth: 2 },
-          { title: "Insights", url: "#insights", depth: 2 },
         ]}
         options={{
           threshold: 0,
